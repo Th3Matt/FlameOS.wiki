@@ -1,0 +1,3 @@
+FlameOS' kernel, the 10Loader, is a kernel that fits within 10 sectors and loads the terminal (shell prompt) in ring 3. It contains the PS/2 keyboard driver, ATA driver and the (default) FS driver.
+It will contain a driver (ring 2) interface for executing direct comunications with inb and outb.
+Ring 1 privileges will be given to accounts used by system administrators, while regular users only get userspace privileges.
